@@ -61,7 +61,7 @@ A: Currently, this feature is not available.
 A: Please report bugs through our GitHub issues page.
 
 ## Support
-For support, please email [support@stickynotes.com](mailto:info@movie-verse.com).
+For support, please email [info@movie-verse.com](mailto:info@movie-verse.com).
 
 ## License
 StickyNotes is released under the MIT License. This permits use, modification, and distribution for personal and commercial purposes.
